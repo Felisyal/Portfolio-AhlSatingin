@@ -1,0 +1,8 @@
+node_modules
+dist
+*.log
+.DS_Store
+
+# Project notes — kept on this computer only
+CLAUDE.md
+PROMPT.md

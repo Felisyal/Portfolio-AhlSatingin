@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahl B. Satingin — AI Automation &amp; Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Ahl B. Satingin, an IT student in Manila building AI agents, automations, and full-stack web apps." />
+    <meta name="theme-color" content="#ffffff" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Ahl B. Satingin — AI Automation & Full-Stack Developer" />
+    <meta property="og:description" content="Portfolio of Ahl B. Satingin, an IT student in Manila building AI agents, automations, and full-stack web apps." />
+    <meta property="og:image" content="%BASE_URL%assets/images/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ahl B. Satingin — AI Automation & Full-Stack Developer" />
+    <meta name="twitter:description" content="Portfolio of Ahl B. Satingin, an IT student in Manila building AI agents, automations, and full-stack web apps." />
+    <meta name="twitter:image" content="%BASE_URL%assets/images/og-image.jpg" />
+
+    <!-- Favicon: inline SVG "AS" monogram -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23ffffff'%3EAS%3C/text%3E%3C/svg%3E" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet" />
+
+    <!-- Set the theme before React mounts so there is no flash of the wrong theme -->
+    <script>
+      (function () {
+        var theme;
+        try { theme = localStorage.getItem('theme'); } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

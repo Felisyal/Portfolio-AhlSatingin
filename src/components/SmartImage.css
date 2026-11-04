@@ -1,0 +1,23 @@
+.smart-placeholder {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at 30% 25%, #ffffff 0%, transparent 55%),
+    linear-gradient(145deg, #ececec 0%, #d4d4d4 100%);
+}
+[data-theme='dark'] .smart-placeholder {
+  background:
+    radial-gradient(circle at 30% 25%, #3a3a3a 0%, transparent 55%),
+    linear-gradient(145deg, #262626 0%, #141414 100%);
+}
+
+.smart-placeholder-initials {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(3rem, 9vw, 5.5rem);
+  letter-spacing: -0.04em;
+  color: #5e5e5e;
+}
+[data-theme='dark'] .smart-placeholder-initials { color: #9a9a9a; }

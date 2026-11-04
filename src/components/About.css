@@ -1,0 +1,89 @@
+.about-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 72px;
+  align-items: start;
+}
+
+.about-intro .section-title { text-align: left; }
+
+.about-paragraph {
+  margin-top: 24px;
+  max-width: 45ch;
+  color: var(--muted);
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.about-lists {
+  display: grid;
+  gap: 32px;
+  padding-top: 8px;
+}
+
+.about-heading {
+  margin-bottom: 14px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.about-list {
+  display: grid;
+  gap: 16px;
+  border-left: 1px solid var(--border);
+  padding-left: 18px;
+}
+
+.about-item-title {
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.about-item-detail {
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+.about-item-note {
+  margin-top: 4px;
+  font-size: 0.875rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+/* Certificate picture: one clickable thumbnail */
+.about-cert-image {
+  grid-template-columns: 1fr;
+  max-width: 340px;
+  margin-top: 12px;
+}
+.about-cert-image .gallery-thumb img {
+  aspect-ratio: 1034 / 570;
+  object-position: center;
+}
+
+.about-languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.about-languages li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.about-languages .about-item-title { font-size: 0.9375rem; }
+.about-languages .about-item-detail { font-size: 0.8125rem; }
+
+@media (max-width: 860px) {
+  .about-inner {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}
