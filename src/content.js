@@ -315,7 +315,6 @@ const content = {
       {
         name: 'Microsoft Certified: Azure AI Apps and Agents Developer Associate (AI-103)',
         detail: 'Earned Sept 2, 2026 · Expires Sept 3, 2027 · Credential ID F8F0E8E33296BAE3',
-        // Certificate picture (click to view full size)
         image: {
           src: 'assets/images/gallery/microsoft-certificate.jpg',
           thumb: 'assets/images/gallery/microsoft-certificate-thumb.jpg',
@@ -326,7 +325,7 @@ const content = {
         name: 'AWS Certified AI Practitioner',
         detail: 'Issued by Amazon Web Services Training and Certification · Earned Nov 13, 2026 · Expires Nov 13, 2029 ',
         image: {
-          src: 'C:\Users\AHL\Desktop\AhlPortfolio\public\assets\images\aws-certified-ai-practitioner.png',
+          src: 'C:\Users\AHL\Desktop\AhlPortfolio\public\assets\images\aws-thumb.png',
           thumb: 'C:\Users\AHL\Desktop\AhlPortfolio\public\assets\images\gallery\aws-thumb.png',
           caption: 'AWS Certified AI Practitioner'
         }
