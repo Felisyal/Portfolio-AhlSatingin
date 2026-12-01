@@ -323,13 +323,13 @@ const content = {
       },
       {
         name: 'AWS Certified AI Practitioner',
-        detail: 'Issued by Amazon Web Services Training and Certification · Earned Nov 13, 2026 · Expires Nov 13, 2029 ',
+        detail: 'Issued by Amazon Web Services Training and Certification · Earned Nov 13, 2026 · Expires Nov 13, 2029',
         image: {
-          src: 'C:\Users\AHL\Desktop\AhlPortfolio\public\assets\images\aws-thumb.png',
-          thumb: 'C:\Users\AHL\Desktop\AhlPortfolio\public\assets\images\gallery\aws-thumb.png',
-          caption: 'AWS Certified AI Practitioner'
-        }
-      }
+          src: 'assets/images/aws-thumb_copy.png',
+          thumb: 'assets/images/gallery/aws-thumb.png',
+          caption: 'AWS Certified AI Practitioner',
+        },
+      },
     ],
     languages: [
       { name: 'English', level: 'Proficient' },
